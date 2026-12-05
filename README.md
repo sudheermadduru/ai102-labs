@@ -1,2 +1,19 @@
-# ai102-labs
-Hands-on Azure AI labs: Foundry, Azure OpenAI, RAG, agents (AI-102 prep)
+# Azure AI Labs – AI-102 Journey
+
+Hands-on labs building AI solutions on **Microsoft Foundry and Azure OpenAI**, as part of my move from Microsoft 365 / Power Platform delivery (19+ years) into **Data & AI Solutions Architecture**.
+
+## Labs
+| Day | Lab | Skills |
+|---|---|---|
+| 1 | Azure AI foundations | Foundry project setup, cost control, RAG concepts |
+| 2 | [Chat app with memory](day2_chat.py) | Azure OpenAI v1 API, system prompts, token usage |
+| 3 | Email triage to JSON *(coming)* | Prompt engineering, structured outputs, schemas |
+
+## Tech
+Microsoft Foundry · Azure OpenAI (gpt-6-luna) · Python · Azure CLI · Cloud Shell
+
+## Notes
+Learning notes in [/notes](notes/)
+
+---
+Certifications: Azure Solutions Architect Expert · Azure DevOps Engineer · PMP · *AI-102 (in progress)*
