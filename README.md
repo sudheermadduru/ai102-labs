@@ -8,9 +8,11 @@ Hands-on labs building AI solutions on **Microsoft Foundry and Azure OpenAI**, a
 | 1 | Azure AI foundations | Foundry project setup, cost control, RAG concepts |
 | 2 | [Chat app with memory](day2_chat.py) | Azure OpenAI v1 API, system prompts, token usage |
 | 3 | [Email triage to JSON](day3_triage.py) | Prompt engineering, structured outputs, JSON schema, enums |
+| 4 | [Semantic vs keyword search](day4_search.py) | Embeddings, cosine similarity, relevance threshold, multilingual limits |
 
 ## Tech
 Microsoft Foundry · Azure OpenAI (gpt-6-luna) · Python · Azure CLI · Cloud Shell
+Microsoft Foundry · Azure OpenAI (gpt-6-luna, text-embeddings) · Python · Azure CLI · Cloud Shell
 
 ## Notes
 Learning notes in [/notes](notes/)
