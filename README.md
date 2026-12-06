@@ -11,9 +11,7 @@ Hands-on labs building AI solutions on **Microsoft Foundry and Azure OpenAI**, a
 | 4 | [Semantic vs keyword search](day4_search.py) | Embeddings, cosine similarity, relevance threshold, multilingual limits |
 
 ## Tech
-Microsoft Foundry · Azure OpenAI (gpt-6-luna) · Python · Azure CLI · Cloud Shell
 Microsoft Foundry · Azure OpenAI (gpt-6-luna, text-embeddings) · Python · Azure CLI · Cloud Shell
-
 ## Notes
 Learning notes in [/notes](notes/)
 
