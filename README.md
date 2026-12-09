@@ -13,7 +13,7 @@ Hands-on labs building AI solutions on **Microsoft Foundry and Azure OpenAI**, a
 | 6 | [Azure AI Search: keyword vs vector vs hybrid](day6_search.py) | Index schema, HNSW vector field, hybrid RRF, analyzer limits |
 
 ## Tech
-Microsoft Foundry · Azure OpenAI (gpt-6-luna, text-embeddings) · Python · Azure CLI · Cloud Shell
+Microsoft Foundry · Azure OpenAI (gpt-6-luna, text-embeddings) · Azure AI Search · Python · Azure CLI · Cloud Shell
 ## Notes
 Learning notes in [/notes](notes/)
 
