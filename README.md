@@ -10,6 +10,7 @@ Hands-on labs building AI solutions on **Microsoft Foundry and Azure OpenAI**, a
 | 3 | [Email triage to JSON](day3_triage.py) | Prompt engineering, structured outputs, JSON schema, enums |
 | 4 | [Semantic vs keyword search](day4_search.py) | Embeddings, cosine similarity, relevance threshold, multilingual limits |
 | 5 | [RAG HR assistant with citations](day5_rag.py) | Retrieval + generation, grounding prompt, citations, top-K, threshold fallback |
+| 6 | [Azure AI Search: keyword vs vector vs hybrid](day6_search.py) | Index schema, HNSW vector field, hybrid RRF, analyzer limits |
 
 ## Tech
 Microsoft Foundry · Azure OpenAI (gpt-6-luna, text-embeddings) · Python · Azure CLI · Cloud Shell
