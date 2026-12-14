@@ -13,6 +13,7 @@ Hands-on labs building AI solutions on **Microsoft Foundry and Azure OpenAI**, a
 | 6 | [Azure AI Search: keyword vs vector vs hybrid](day6_search.py) | Index schema, HNSW vector field, hybrid RRF, analyzer limits |
 | 7 | [Production RAG: AI Search + semantic ranker](day7_rag_search.py) | Hybrid + semantic re-ranking, threshold tuning from data, grounded answers |
 | 8 | Foundry Agent: HR policy agent (portal) | Agent = model + instructions + tools; file search, code interpreter, traces |
+| 9 | [Coded agent with custom actions](day9_agent.py) | Function calling, agent loop, human approval, code-level security, tool design |
 
 ## Tech
 Microsoft Foundry · Azure OpenAI (gpt-6-luna, text-embeddings) · Azure AI Search (hybrid + semantic ranker) · Python · Azure CLI · Cloud Shell
