@@ -17,7 +17,7 @@ Hands-on labs building AI solutions on **Microsoft Foundry and Azure OpenAI**, a
 | 10 | [Responsible AI: Content Safety + guardrails](day10_safety.py) | Prompt Shields (direct + indirect), text moderation limits, Foundry guardrails, safe escalation |
 
 ## Tech
-Microsoft Foundry · Azure OpenAI (gpt-6-luna, text-embeddings) · Azure AI Search (hybrid + semantic ranker) · Python · Azure CLI · Cloud Shell
+Microsoft Foundry (Agents, Guardrails) · Azure OpenAI · Azure AI Search (hybrid + semantic ranker) · Azure AI Content Safety · Python · Azure CLI · Cloud Shell
 ## Notes
 Learning notes in [/notes](notes/)
 
