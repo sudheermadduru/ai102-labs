@@ -12,7 +12,7 @@ Hands-on labs building AI solutions on **Microsoft Foundry and Azure OpenAI**, a
 | 5 | [RAG HR assistant with citations](day5_rag.py) | Retrieval + generation, grounding prompt, citations, top-K, threshold fallback |
 | 6 | [Azure AI Search: keyword vs vector vs hybrid](day6_search.py) | Index schema, HNSW vector field, hybrid RRF, analyzer limits |
 | 7 | [Production RAG: AI Search + semantic ranker](day7_rag_search.py) | Hybrid + semantic re-ranking, threshold tuning from data, grounded answers |
-| 8 | Foundry Agent: HR policy agent (portal) | Agent = model + instructions + tools; file search, code interpreter, traces |
+| 8 | [Foundry Agent: HR policy agent (portal)](notes/Day08-notes.md) | No-code agent: file search, code interpreter, traces showing the agent choosing its own tools; versioning lessons |
 | 9 | [Coded agent with custom actions](day9_agent.py) | Function calling, agent loop, human approval, code-level security, tool design |
 | 10 | [Responsible AI: Content Safety + guardrails](day10_safety.py) | Prompt Shields (direct + indirect), text moderation limits, Foundry guardrails, safe escalation |
 
