@@ -16,9 +16,11 @@ Hands-on labs building AI solutions on **Microsoft Foundry and Azure OpenAI**, a
 | 9 | [Coded agent with custom actions](day9_agent.py) | Function calling, agent loop, human approval, code-level security, tool design |
 | 10 | [Responsible AI: Content Safety + guardrails](day10_safety.py) | Prompt Shields (direct + indirect), text moderation limits, Foundry guardrails, safe escalation |
 | 11 | [Language, Translator & Speech pipeline](day11_language.py) | Translate-first multilingual analysis, sentiment, key phrases, PII masking, Telugu text-to-speech |
+| 12 | [Vision + Document Intelligence: expense check](day12_docs.py) | Image captions & OCR, prebuilt invoice extraction, confidence thresholds, policy rules, human review |
 
 ## Tech
-Microsoft Foundry (Agents, Guardrails) · Azure OpenAI · Azure AI Search (hybrid + semantic ranker) · Azure AI Content Safety · Azure AI Language · Azure AI Translator · Azure AI Speech · Python · Azure CLI · Cloud Shell
+Microsoft Foundry (Agents, Guardrails) · Azure OpenAI · Azure AI Search (hybrid + semantic ranker) · Azure AI Content Safety · Azure AI Language · Azure AI Translator · Azure AI Speech · Azure AI Vision · Azure AI Document Intelligence · Python · Azure CLI · Cloud Shell
+
 ## Notes
 Learning notes in [/notes](notes/)
 
