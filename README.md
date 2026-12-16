@@ -18,7 +18,7 @@ Hands-on labs building AI solutions on **Microsoft Foundry and Azure OpenAI**, a
 | 11 | [Language, Translator & Speech pipeline](day11_language.py) | Translate-first multilingual analysis, sentiment, key phrases, PII masking, Telugu text-to-speech |
 
 ## Tech
-Microsoft Foundry (Agents, Guardrails) · Azure OpenAI · Azure AI Search (hybrid + semantic ranker) · Azure AI Content Safety · Python · Azure CLI · Cloud Shell
+Microsoft Foundry (Agents, Guardrails) · Azure OpenAI · Azure AI Search (hybrid + semantic ranker) · Azure AI Content Safety · Azure AI Language · Azure AI Translator · Azure AI Speech · Python · Azure CLI · Cloud Shell
 ## Notes
 Learning notes in [/notes](notes/)
 
