@@ -19,12 +19,13 @@ Hands-on labs building AI solutions on **Microsoft Foundry and Azure OpenAI**, a
 | 12 | [Vision + Document Intelligence: expense check](day12_docs.py) | Image captions & OCR, prebuilt invoice extraction, confidence thresholds, policy rules, human review |
 | 13 | [Keyless auth + monitoring](day13_keyless.py) | Entra ID tokens, least-privilege RBAC, managed identity pattern, token metrics by deployment |
 | 14 | [Evaluation pipeline: go/no-go](day14_eval.py) | Test set (happy path + off-topic + jailbreak + safety), rule checks + AI-as-judge groundedness, pass-rate gate (100% vs 60%) |
+| 16 | [Pull-model RAG pipeline + layout extraction](day16_layout.py) | Indexer + skillset + integrated vectorization from Blob, managed identity, permission-based result filtering, Document Intelligence layout to Markdown |
 
 ## Tech
-Microsoft Foundry (Agents, Guardrails) · Azure OpenAI · Azure AI Search (hybrid + semantic ranker) · Azure AI Content Safety · Azure AI Language · Azure AI Translator · Azure AI Speech · Azure AI Vision · Azure AI Document Intelligence · Microsoft Entra ID (RBAC) · Azure Monitor · Python · Azure CLI · Cloud Shell
+Microsoft Foundry (Agents, Guardrails) · Azure OpenAI · Azure AI Search (hybrid + semantic ranker) · Indexers & skillsets (integrated vectorization)· Azure AI Content Safety · Azure AI Language · Azure AI Translator · Azure AI Speech · Azure AI Vision · Azure AI Document Intelligence · Microsoft Entra ID (RBAC) · Azure Monitor · Python · Azure CLI · Cloud Shell
 
 ## Notes
 Learning notes in [/notes](notes/)
 
 ---
-Certifications: Azure Solutions Architect Expert · Azure DevOps Engineer · PMP · *AI-102 (in progress)*
+Certifications: Azure Solutions Architect Expert · Azure DevOps Engineer · PMP · *AI-103 (in progress)*
